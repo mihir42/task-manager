@@ -2,5 +2,13 @@
   {
     "Task": "Learn math",
     "Status": "Not started"
+  },
+  {
+    "Task": "movie",
+    "Status": "Not started"
+  },
+  {
+    "Task": "shopping",
+    "Status": "In progress"
   }
 ]

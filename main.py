@@ -1,4 +1,5 @@
 import json
+import sqlite3
 
 try:
     with open("tasks.json", "r") as file:
@@ -142,7 +143,7 @@ def menu():
                                         delete -= 1
                                         tasks.pop(delete)
                                         save()
-                                        print("\nDeletion successfull!")
+                                        print("\nDeletion successful!")
                                         quit += 1
                                         break
                                     else:
